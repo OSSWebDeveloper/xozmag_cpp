@@ -4,6 +4,3 @@ natija/
 *.sqlite3-*
 __pycache__/
 
-# Google Drive zaxirasi kalitlari
-client_secret*.json
-google_drive.json
