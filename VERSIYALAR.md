@@ -1,5 +1,9 @@
 # Versiyalar tarixi
 
+## 2.7.0 — 2026-11-26
+
+Kunlik Google Drive zaxirasi (server, 20:00, ombor .xlsx)
+
 ## 2.6.0 — 2026-11-19
 
 Sayt bilan to'liq tenglashtirish
