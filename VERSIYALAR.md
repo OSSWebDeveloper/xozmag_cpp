@@ -1,5 +1,9 @@
 # Versiyalar tarixi
 
+## 2.7.1 — 2026-11-26
+
+Drive zaxirasi Google Drive ilovasi papkasi orqali (API kerak emas)
+
 ## 2.7.0 — 2026-11-26
 
 Kunlik Google Drive zaxirasi (server, 20:00, ombor .xlsx)
