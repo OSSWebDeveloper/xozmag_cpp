@@ -919,3 +919,8 @@ long long server_sorovlari() {
 }
 
 void server_kuzatuvchi(HWND oyna) { kuzatuvchi = oyna; }
+
+void server_amal_qulfida(const std::function<void()>& f) {
+    AmalQulf aq;
+    f();
+}

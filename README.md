@@ -5,6 +5,19 @@ brauzersiz: kompyuterga o'rnatiladigan `Xozmag.exe`. Sahifalar saytning CSS'i (`
 bo'yicha Direct2D bilan chiziladi: o'sha ranglar (kechki / kunduzgi mavzu), o'sha ikonkalar
 (`ikonlar.html` dan SVG), o'sha yon menyu, kartalar, jadvallar va oynalar.
 
+## Kunlik Google Drive zaxirasi (v2.7.0 dan)
+
+`Xozmag.exe --server` har kuni **20:00** da omborni `Xozmag exe ombor YYYY-MM-DD.xlsx` qilib
+Google Drive'dagi `Xozmag zaxira` papkasiga yuklaydi (saytdagi bilan bir xil format, Excel
+yuklagichiga qaytarib yuklanadi). Vaqt va papka — `src/drive.cpp` boshidagi konstantalar; UI yo'q.
+
+Ulash bir marta: Google Cloud'da *Desktop app* OAuth mijozi (Drive API yoqilgan, consent screen
+**Publish app**), keyin `python asboblar\google_ulash.py client_secret_XXXX.json` →
+`%LOCALAPPDATA%\Xozmag\google_drive.json`. Sayt uchun olingan shu faylning o'zi ham bo'ladi.
+
+Navbat va jurnal: `%LOCALAPPDATA%\Xozmag\drive_zaxira\` (`navbat\`, `jurnal.log`, oxirgi 30 nusxa).
+Internet bo'lmasa har 10 daqiqada qayta urinadi. Sinov: `XOZMAG_ZAXIRA_VAQT=19:05` muhit o'zgaruvchisi.
+
 ## Server va kassalar (v2.2.0 dan)
 
 Baza bitta kompyuterda turadi, boshqalar unga ichki tarmoq orqali ulanadi:

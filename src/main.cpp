@@ -317,6 +317,7 @@ static void chiz() {
 
 static LRESULT CALLBACK jarayon(HWND h, UINT m, WPARAM w, LPARAM l) {
     float ms = gfx.masshtab();
+    if (drive_xabari(m, l)) return 1;
     switch (m) {
         case WM_PAINT: {
             // Kadr ichida MessageBox/fayl oynasi ochilsa Windows qayta chizishni so'raydi.
@@ -527,6 +528,7 @@ int WINAPI wWinMain(HINSTANCE hi, HINSTANCE, PWSTR, int) {
 
     if (server_rejim) {
         server_kuzatuvchi(hOyna);
+        drive_zaxira_boshla(hOyna);
         ShowWindow(hOyna, SW_SHOWNORMAL);
     } else {
         ShowWindow(hOyna, SW_SHOWMAXIMIZED);

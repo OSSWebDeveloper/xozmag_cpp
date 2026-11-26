@@ -42,6 +42,10 @@ wstring printer_qisqacha();
 void printerlar_tayyor();           // main.cpp: «Davom etish» bosilganda
 wstring malumot_papka();            // sozlama.ini turgan papka (hisobot, drayverlar)
 
+// Kunlik Google Drive zaxirasi (drive.cpp), faqat server rejimida
+void drive_zaxira_boshla(HWND oyna);
+bool drive_xabari(UINT m, LPARAM l);  // oyna jarayonida: fayl asosiy oqimda yaratiladi
+
 // Etiketka (etiketka.cpp): rasta uchun narx yorlig'i
 constexpr int ETIKETKA_KOPI = 500;  // bir yo'la chop etiladigan yorliqlar chegarasi
 // Nechta yorliq kerak: sanaladigan tovarning har biriga bittadan (kg, metr, litr — bitta)

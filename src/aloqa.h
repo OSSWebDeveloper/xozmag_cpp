@@ -5,6 +5,7 @@
 // boradi, natija qaytadi. Kirish (login/parol) server tomonida tekshiriladi va sessiya
 // beriladi: sessiyasiz so'rov bajarilmaydi.
 #pragma once
+#include <functional>
 #include <stdexcept>
 
 #include "db.h"
@@ -62,3 +63,5 @@ bool server_baza_almashtir(const wstring& baza_fayl, wstring& xato);  // hamma k
 std::vector<Mijoz> server_mijozlari();
 long long server_sorovlari();
 void server_kuzatuvchi(HWND oyna);  // mijozlar o'zgarsa shu oyna qayta chiziladi
+// Serverning global bazasida (kassalarning og'ir amallari bilan navbatma-navbat) bajarish
+void server_amal_qulfida(const std::function<void()>& f);
